@@ -9,5 +9,5 @@ PNPM_VERSION = "12"
 
 [[d1_databases]]
 binding = "DB"
-database_name = "steingass-v3"
-database_id = "04a9e9fe-c81d-4f33-8207-91111a6e3524"
+database_name = "steingass-v4"
+database_id = "7158a038-cb85-4749-afd4-ed3b7984c970"
