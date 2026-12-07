@@ -3,10 +3,6 @@ workers_dev = true
 compatibility_date = "2026-11-01"
 compatibility_flags = ["nodejs_compat"]
 
-[vars]
-NODE_VERSION = "26"
-PNPM_VERSION = "12"
-
 [[d1_databases]]
 binding = "DB"
 database_name = "steingass-v4"
