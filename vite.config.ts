@@ -8,11 +8,7 @@ export default defineConfig({
 	plugins: [
 		sveltekit({
 			preprocess: vitePreprocess(),
-			adapter: adapter({
-				routes: {
-					exclude: ["<build>", "<prerendered>", "/*.jpg", "/*.woff2"],
-				},
-			}),
+			adapter: adapter(),
 		}),
 		tailwindcss(),
 	],

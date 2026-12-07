@@ -1,7 +1,7 @@
 name = "steingass"
+workers_dev = true
 compatibility_date = "2026-11-01"
 compatibility_flags = ["nodejs_compat"]
-pages_build_output_dir = ".svelte-kit/cloudflare"
 
 [vars]
 NODE_VERSION = "26"
@@ -11,3 +11,7 @@ PNPM_VERSION = "12"
 binding = "DB"
 database_name = "steingass-v4"
 database_id = "7158a038-cb85-4749-afd4-ed3b7984c970"
+
+[[routes]]
+pattern = "steingass.theobeers.com"
+custom_domain = true
