@@ -78,7 +78,7 @@
 	With the data in hand, it was only a matter of developing a basic frontend app to interface with
 	it. (Well, there are other potentially interesting things that I’ve done with this project—e.g.,
 	calculating <em>abjad</em> values—but I don’t have time to get into it now. Maybe later.) This
-	site is hosted via Cloudflare Pages; the
+	site runs on Cloudflare Workers. The
 	<a
 		href="https://github.com/theodore-s-beers/steingass-app"
 		target="_blank"
